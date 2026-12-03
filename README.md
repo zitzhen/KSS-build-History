@@ -19,6 +19,7 @@ The same logs are also served over HTTPS under the apt repository at
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2026-12-03-47128400663/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-03-47128400663) | 2026-12-03 | 3 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-03-47128400663) |
 | [`2026-12-02-46915188693/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-02-46915188693) | 2026-12-02 | 3 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-02-46915188693) |
 
 Each release named after a run carries that run's log files and the
