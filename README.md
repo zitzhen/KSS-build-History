@@ -1,7 +1,7 @@
-# kzhento-Software-Source build logs
+# zhento-Software-Source build logs
 
 Build logs of every publish run of
-[kzhento-Software-Source](https://github.com/zitzhen/kzhento-Software-Source), the apt repository
+[zhento-Software-Source](https://github.com/zitzhen/kzhento-Software-Source), the apt repository
 published at <https://apt.kzhento.zitzhen.cn>.
 
 Each directory is one publish run, named `<date>-<run-id>` in UTC, and
@@ -19,6 +19,7 @@ The same logs are also served over HTTPS under the apt repository at
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2026-12-16-49810165818/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-16-49810165818) | 2026-12-16 | 1 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-16-49810165818) |
 | [`2026-12-10-48609866348/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-10-48609866348) | 2026-12-10 | 3 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-10-48609866348) |
 | [`2026-12-03-47128400663/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-03-47128400663) | 2026-12-03 | 3 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-03-47128400663) |
 | [`2026-12-02-46915188693/`](https://github.com/zitzhen/KSS-build-History/tree/main/2026-12-02-46915188693) | 2026-12-02 | 3 | [release](https://github.com/zitzhen/KSS-build-History/releases/tag/2026-12-02-46915188693) |
